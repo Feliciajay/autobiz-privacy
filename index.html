@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Autobiz</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #ffffff;
+      --surface: #f8f9fb;
+      --border: #e4e7ec;
+      --text-primary: #111827;
+      --text-secondary: #4b5563;
+      --text-muted: #9ca3af;
+      --accent: #1a56db;
+      --accent-light: #eff4ff;
+      --radius: 10px;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text-primary);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    header {
+      background: var(--text-primary);
+      padding: 28px 24px;
+      text-align: center;
+    }
+
+    header .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    header .logo-mark {
+      width: 38px;
+      height: 38px;
+      background: var(--accent);
+      border-radius: 9px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: -1px;
+    }
+
+    header h1 {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: #fff;
+      letter-spacing: -0.3px;
+    }
+
+    .hero {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 48px 24px 40px;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      color: var(--text-primary);
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      color: var(--text-secondary);
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    .meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--accent-light);
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 20px;
+      margin-top: 16px;
+      letter-spacing: 0.2px;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 56px 24px 80px;
+    }
+
+    .toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 28px;
+      margin-bottom: 48px;
+    }
+
+    .toc h3 {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .toc ol {
+      list-style: none;
+      counter-reset: toc;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px 24px;
+    }
+
+    @media (max-width: 520px) {
+      .toc ol { grid-template-columns: 1fr; }
+    }
+
+    .toc ol li {
+      counter-increment: toc;
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .toc ol li::before {
+      content: counter(toc, decimal-leading-zero);
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .toc ol li a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .toc ol li a:hover { color: var(--accent); }
+
+    section {
+      margin-bottom: 48px;
+      scroll-margin-top: 24px;
+    }
+
+    section h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section h2 span {
+      display: inline-block;
+      background: var(--accent-light);
+      color: var(--accent);
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-right: 10px;
+      vertical-align: middle;
+      letter-spacing: 0.4px;
+    }
+
+    p { color: var(--text-secondary); margin-bottom: 14px; }
+    p:last-child { margin-bottom: 0; }
+
+    ul, ol {
+      color: var(--text-secondary);
+      padding-left: 20px;
+      margin-bottom: 14px;
+    }
+
+    li { margin-bottom: 6px; }
+
+    .callout {
+      background: var(--accent-light);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 16px 20px;
+      margin: 20px 0;
+      color: var(--text-secondary);
+      font-size: 0.93rem;
+    }
+
+    .callout strong { color: var(--accent); }
+
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 28px;
+      margin-top: 16px;
+    }
+
+    .contact-card p { margin: 4px 0; font-size: 0.93rem; }
+    .contact-card a { color: var(--accent); text-decoration: none; }
+    .contact-card a:hover { text-decoration: underline; }
+
+    footer {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <div class="logo-mark">A</div>
+    <h1>Autobiz</h1>
+  </div>
+</header>
+
+<div class="hero">
+  <h2>Privacy Policy</h2>
+  <p>How we collect, use, and protect your personal information when you use the Autobiz app.</p>
+  <div class="meta">Last updated: June 26, 2025</div>
+</div>
+
+<div class="container">
+
+  <nav class="toc">
+    <h3>Contents</h3>
+    <ol>
+      <li><a href="#information-we-collect">Information We Collect</a></li>
+      <li><a href="#how-we-use">How We Use Your Information</a></li>
+      <li><a href="#sharing">Sharing Your Information</a></li>
+      <li><a href="#data-security">Data Security</a></li>
+      <li><a href="#data-retention">Data Retention</a></li>
+      <li><a href="#your-rights">Your Rights</a></li>
+      <li><a href="#children">Children's Privacy</a></li>
+      <li><a href="#third-party">Third-Party Services</a></li>
+      <li><a href="#changes">Changes to This Policy</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ol>
+  </nav>
+
+  <section id="information-we-collect">
+    <h2><span>01</span>Information We Collect</h2>
+    <p>We collect information you provide directly when you create an account or use our services:</p>
+    <ul>
+      <li><strong>Account information:</strong> Name, email address, phone number, and password.</li>
+      <li><strong>Identity verification:</strong> Government-issued ID and other KYC (Know Your Customer) documents required by applicable financial regulations.</li>
+      <li><strong>Transaction data:</strong> Payment details, transaction history, and billing information.</li>
+      <li><strong>Device information:</strong> Device model, operating system, unique device identifiers, and IP address.</li>
+      <li><strong>Usage data:</strong> How you interact with the app, features accessed, and session logs.</li>
+      <li><strong>Location data:</strong> Approximate location, if you grant permission, to comply with regulatory requirements.</li>
+    </ul>
+  </section>
+
+  <section id="how-we-use">
+    <h2><span>02</span>How We Use Your Information</h2>
+    <p>We use the information we collect to:</p>
+    <ul>
+      <li>Create and manage your account</li>
+      <li>Process transactions and payments</li>
+      <li>Verify your identity and comply with anti-fraud and AML regulations</li>
+      <li>Send transaction confirmations, receipts, and service notifications</li>
+      <li>Respond to your support requests</li>
+      <li>Improve and personalise the app experience</li>
+      <li>Comply with applicable laws, regulations, and legal obligations</li>
+    </ul>
+    <div class="callout">
+      <strong>We do not sell your personal data.</strong> We will never sell or rent your personal information to third parties for marketing purposes.
+    </div>
+  </section>
+
+  <section id="sharing">
+    <h2><span>03</span>Sharing Your Information</h2>
+    <p>We may share your information with:</p>
+    <ul>
+      <li><strong>Payment processors and banking partners</strong> to facilitate transactions.</li>
+      <li><strong>Identity verification services</strong> to comply with KYC and AML obligations.</li>
+      <li><strong>Cloud infrastructure providers</strong> who host and operate our systems under strict confidentiality agreements.</li>
+      <li><strong>Regulatory authorities and law enforcement</strong> when required by law or court order.</li>
+    </ul>
+    <p>All third-party service providers are contractually obligated to handle your data in accordance with this Privacy Policy and applicable data protection laws.</p>
+  </section>
+
+  <section id="data-security">
+    <h2><span>04</span>Data Security</h2>
+    <p>We implement industry-standard security measures to protect your information, including:</p>
+    <ul>
+      <li>End-to-end encryption of sensitive data in transit and at rest</li>
+      <li>Secure authentication and PIN-based access controls</li>
+      <li>Regular security audits and vulnerability assessments</li>
+      <li>Strict internal access controls on a need-to-know basis</li>
+    </ul>
+    <p>While we take all reasonable steps to protect your data, no system is completely immune to security risks. Please keep your login credentials confidential and notify us immediately if you suspect unauthorised access to your account.</p>
+  </section>
+
+  <section id="data-retention">
+    <h2><span>05</span>Data Retention</h2>
+    <p>We retain your personal data for as long as your account is active, and for a period thereafter as required by applicable financial regulations (typically 5–7 years for transaction records). When data is no longer required, we securely delete or anonymise it.</p>
+  </section>
+
+  <section id="your-rights">
+    <h2><span>06</span>Your Rights</h2>
+    <p>Depending on your location, you may have the following rights regarding your personal data:</p>
+    <ul>
+      <li><strong>Access:</strong> Request a copy of the personal data we hold about you.</li>
+      <li><strong>Correction:</strong> Request correction of inaccurate or incomplete data.</li>
+      <li><strong>Deletion:</strong> Request deletion of your personal data, subject to legal retention obligations.</li>
+      <li><strong>Portability:</strong> Request your data in a machine-readable format.</li>
+      <li><strong>Objection:</strong> Object to certain types of processing, such as marketing.</li>
+    </ul>
+    <p>To exercise any of these rights, contact us using the details in the <a href="#contact" style="color: var(--accent);">Contact Us</a> section below.</p>
+  </section>
+
+  <section id="children">
+    <h2><span>07</span>Children's Privacy</h2>
+    <p>Autobiz is not intended for use by individuals under the age of 18. We do not knowingly collect personal information from children. If you believe a minor has provided us with personal information, please contact us immediately so we can delete it.</p>
+  </section>
+
+  <section id="third-party">
+    <h2><span>08</span>Third-Party Services</h2>
+    <p>Our app may integrate with or link to third-party services (such as payment gateways, analytics tools, or social login providers). This Privacy Policy does not apply to those third-party services. We encourage you to review their privacy policies before sharing any personal information with them.</p>
+  </section>
+
+  <section id="changes">
+    <h2><span>09</span>Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time to reflect changes in our practices, technology, or legal requirements. When we make significant changes, we will notify you through the app or via the email address associated with your account.</p>
+    <p>Continued use of the Autobiz app after any changes constitutes your acceptance of the updated Privacy Policy.</p>
+  </section>
+
+  <section id="contact">
+    <h2><span>10</span>Contact Us</h2>
+    <p>If you have any questions, concerns, or requests regarding this Privacy Policy or how we handle your personal data, please reach out to us:</p>
+    <div class="contact-card">
+      <p><strong>Autobiz</strong></p>
+      <p>Email: <a href="mailto:privacy@autobiz.app">privacy@autobiz.app</a></p>
+      <p>Website: <a href="https://autobiz.app" target="_blank" rel="noopener">autobiz.app</a></p>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  &copy; 2025 Autobiz. All rights reserved. &nbsp;·&nbsp; This policy is effective as of June 26, 2025.
+</footer>
+
+</body>
+</html>
